@@ -2,6 +2,8 @@
 
 Muestra en Discord a qué estás jugando en **RetroBat**: el nombre del juego, la consola, el tiempo de juego y el **logo del juego** (o un ícono de la consola si no hay logo). Funciona con todas las consolas de RetroBat y con sus emuladores (RetroArch, PCSX2, Dolphin, DuckStation...).
 
+<img width="307" height="301" alt="example" src="https://github.com/user-attachments/assets/52ab8cc6-ff7a-4d53-b9c1-17f99e1a09a5" />
+
 Es un proyecto **gratuito, sin fines de lucro y de uso no comercial**, hecho solo con librerías y repositorios públicos (más abajo, en *Créditos*). Es un complemento para software que ya existe y no está afiliado a ninguna marca: lee el *Aviso legal y condiciones de uso* antes de usarlo o compartirlo.
 
 ## Instalación en 3 pasos
