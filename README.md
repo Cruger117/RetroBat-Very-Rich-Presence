@@ -35,9 +35,9 @@ Listo. Abre RetroBat y lanza un juego: en unos segundos aparecerá en tu Discord
 - Apaga la presencia propia de RetroArch y de los demás emuladores, que de otro modo taparía a esta (el instalador te lo pregunta).
 
 <p align="center">
-  <img src=<img width="1024" height="493" alt="example2" src="https://github.com/user-attachments/assets/fd286bb0-2af7-40e3-afb0-abcc73a66ed2" alt="example" width="307" height="301" style="border: 2px solid lightgray; border-radius: 20px;" />
+<img width="1024" height="493" alt="example2" src="https://github.com/user-attachments/assets/e3772f95-5cbc-4421-9136-cf51e651f94f" 
+  alt="example2" style="border: 2px solid lightgray; border-radius: 20px;" />
 </p>
-
 
 ## Opciones
 
